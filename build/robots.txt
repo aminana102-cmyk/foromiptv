@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Disallow all non-home paths
+Disallow: /checkout
+Disallow: /privacy
+Disallow: /terms
+Disallow: /refund
+
+Sitemap: https://forumiptv.tv/sitemap.xml
